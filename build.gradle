@@ -10,8 +10,9 @@ base {
 }
 
 repositories {
-    maven { name = 'Meteor releases';  url = 'https://maven.meteordevelopment.org/releases' }
-    maven { name = 'Meteor snapshots'; url = 'https://maven.meteordevelopment.org/snapshots' }
+    mavenCentral()
+    maven { name = 'Meteor releases';  url = 'https://maven.meteordev.org/releases' }
+    maven { name = 'Meteor snapshots'; url = 'https://maven.meteordev.org/snapshots' }
 }
 
 dependencies {
