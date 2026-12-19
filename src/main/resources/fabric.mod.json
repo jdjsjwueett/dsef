@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autonomous-addon",
+  "version": "${version}",
+  "name": "Autonomous Addon",
+  "description": "Meteor Client addon: AuraPlus, AutoTrash, PearlPredictor, TargetHUD.",
+  "authors": ["You"],
+  "license": "CC0-1.0",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.example.autonomous.AutonomousAddon"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "meteor-client": "*"
+  }
+}
